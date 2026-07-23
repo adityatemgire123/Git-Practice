@@ -1,4 +1,4 @@
-Project notes
-line 1 : file created by Aditya
-line 2 : to be updated
-line 3 : to be done
+Project Notes
+Line 1 : File created by Aditya
+Line 2 : Updated by Aditya
+Line 3 : Feature branch work by Aditya
