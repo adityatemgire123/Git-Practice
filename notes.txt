@@ -1,4 +1,4 @@
 Project notes
 line 1 : file created by Aditya
-line 2 : to be updated
+line 2 : file is updated by Tushar
 line 3 : to be done
